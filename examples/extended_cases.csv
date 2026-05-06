@@ -1,0 +1,7 @@
+name,demand,capacity,latency,risk,weight,score,decision,reason
+baseline,63,87,16,12,8,149,review,blockchain tooling baseline scenario exercises the review path for bounded failure handling
+pressure,78,73,26,20,9,102,review,blockchain tooling pressure scenario exercises the review path for bounded failure handling
+surge,104,98,22,15,14,242,accept,blockchain tooling surge scenario keeps the local fixture within the modeled acceptance band
+degraded,70,58,32,26,5,3,review,blockchain tooling degraded scenario exercises the review path for bounded failure handling
+recovery,83,104,16,12,9,211,accept,blockchain tooling recovery scenario keeps the local fixture within the modeled acceptance band
+boundary,80,79,22,15,10,155,review,blockchain tooling boundary scenario exercises the review path for bounded failure handling
